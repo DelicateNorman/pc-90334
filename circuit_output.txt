@@ -1,0 +1,9 @@
+A baseline 0.003453742571 circuit 0.009252746008
+B baseline 0.002405864751 circuit 0.004400489155
+C baseline 0.001446905623 circuit 0.002214307214
+D baseline 0.001052526662 circuit 0.001363071969
+E baseline 0.004458328071 circuit 0.007290593365
+complex cases 128; NPT 82 max error 5.66e-16; conjugated control 1.09
+optimized frames; max error 7.44e-15
+16 recurrence checks; max error 1.44e-15
+N baseline 0.0
